@@ -38,7 +38,7 @@
         <section class="hero" id="beranda">
             <div class="hero-inner">
                 <div class="hero-copy">
-                    <p class="eyebrow">VIBRATING SCREEN <span>Â·</span> DIRECT MOTOR <span>Â·</span> SS304</p>
+                    <p class="eyebrow">VIBRATING SCREEN <span>·</span> DIRECT MOTOR <span>·</span> SS304</p>
                     <h1>Investasi tepat<br>untuk produksi<br>jangka panjang.</h1>
                     <p class="hero-description">Vibrating screen berbahan stainless SS304 dengan direct motor yang minim perawatan, dirancang untuk pemakaian jangka panjang. Harga yang kompetitif membantu efisiensi anggaran pengadaan Anda. Tersedia ukuran standar dan bisa dibuat custom sesuai kebutuhan pabrik.</p>
                     <div class="hero-actions">
@@ -56,9 +56,9 @@
             <div class="section-inner">
                 <h2>Spesifikasi Standar</h2>
                 <div class="spec-grid">
-                    <article class="spec-card"><span>DIAMETER</span><strong>30&quot; Â· 48&quot; Â· 60&quot;</strong></article>
-                    <article class="spec-card"><span>DIRECT MOTOR</span><strong>1 â€“ 2,5 kW</strong></article>
-                    <article class="spec-card"><span>UKURAN MESH</span><strong>20 Â· 30 Â· 40</strong></article>
+                    <article class="spec-card"><span>DIAMETER</span><strong>30&quot; · 48&quot; · 60&quot;</strong></article>
+                    <article class="spec-card"><span>DIRECT MOTOR</span><strong>1 - 2,5 kW</strong></article>
+                    <article class="spec-card"><span>UKURAN MESH</span><strong>20 · 30 · 40</strong></article>
                     <article class="spec-card"><span>MATERIAL</span><strong>SS304</strong></article>
                 </div>
             </div>
@@ -84,11 +84,11 @@
                         <thead><tr><th>Spesifikasi</th><th>Standar</th><th>Bisa Custom</th></tr></thead>
                         <tbody>
                             <tr><th scope="row">Diameter</th><td>30&quot; / 48&quot; / 60&quot;</td><td>Ukuran lain sesuai kapasitas</td></tr>
-                            <tr><th scope="row">Penggerak</th><td>Direct motor 1 â€“ 2,5 kW</td><td>Daya &amp; voltase sesuai pabrik</td></tr>
+                            <tr><th scope="row">Penggerak</th><td>Direct motor 1 - 2,5 kW</td><td>Daya &amp; voltase sesuai pabrik</td></tr>
                             <tr><th scope="row">Mesh</th><td>20 / 30 / 40</td><td>Lebih halus atau lebih kasar</td></tr>
                             <tr><th scope="row">Material</th><td>SS304</td><td>SS316 untuk material korosif</td></tr>
-                            <tr><th scope="row">Jumlah deck</th><td>â€”</td><td>Single atau multi-deck</td></tr>
-                            <tr><th scope="row">Aksesoris</th><td>â€”</td><td>Cover anti debu, posisi spout, finishing</td></tr>
+                            <tr><th scope="row">Jumlah deck</th><td>-</td><td>Single atau multi-deck</td></tr>
+                            <tr><th scope="row">Aksesoris</th><td>-</td><td>Cover anti debu, posisi spout, finishing</td></tr>
                         </tbody>
                     </table>
                 </div>
@@ -122,7 +122,7 @@
     <footer class="site-footer">
         <div class="footer-inner">
             <a class="brand brand-light" href="#beranda" aria-label="SMART - kembali ke atas"><img class="brand-logo" src="{{ asset('images/smart-logo-white.png') }}" alt=""></a>
-            <p>PT. Syirkah Mandiri Artomoro Â· Pekanbaru, Riau Â· <a href="https://www.syirkahmandiri.com" target="_blank" rel="noopener noreferrer">www.syirkahmandiri.com</a></p>
+            <p>PT. Syirkah Mandiri Artomoro - Pekanbaru, Riau · <a href="https://www.syirkahmandiri.com" target="_blank" rel="noopener noreferrer">www.syirkahmandiri.com</a></p>
         </div>
     </footer>
 </body>
