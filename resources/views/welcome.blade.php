@@ -20,8 +20,7 @@
     <header class="site-header">
         <div class="nav-wrap">
             <a class="brand" href="#beranda" aria-label="SMART - kembali ke beranda">
-                <span class="brand-name">SMART</span>
-                <span class="brand-tagline">EQUIPMENT &amp; PLANT SOLUTION</span>
+                <img class="brand-logo" src="{{ asset('images/smart-logo.png') }}" alt="">
             </a>
             <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Buka menu navigasi">
                 <span></span><span></span><span></span>
@@ -154,7 +153,7 @@
 
     <footer class="site-footer">
         <div class="footer-inner">
-            <a class="brand brand-light" href="#beranda" aria-label="SMART - kembali ke atas"><span class="brand-name">SMART</span><span class="brand-tagline">EQUIPMENT &amp; PLANT SOLUTION</span></a>
+            <a class="brand brand-light" href="#beranda" aria-label="SMART - kembali ke atas"><img class="brand-logo" src="{{ asset('images/smart-logo-white.png') }}" alt=""></a>
             <p>PT. Syirkah Mandiri Artomoro · Pekanbaru, Riau · <a href="https://www.syirkahmandiri.com" target="_blank" rel="noopener noreferrer">www.syirkahmandiri.com</a></p>
         </div>
     </footer>
